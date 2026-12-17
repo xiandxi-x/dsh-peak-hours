@@ -10,7 +10,7 @@
   },
   "scripts": {
     "build": "node packages/dsh-peak-indicator/build.mjs",
-    "test": "node --test --test-isolation=none",
+    "test": "node --test --experimental-test-isolation=none",
     "verify": "npm run build && npm test"
   }
 }
