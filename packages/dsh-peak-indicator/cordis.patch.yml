@@ -1,0 +1,6 @@
+# dsh-peak-indicator bundle patch: one row that mounts both halves.
+# The Host half only folds and serves the peak-window clock; the Client half
+# renders it into the window status bar (shell.bottom).
+- insert:
+    - id: peak-indicator
+      name: 'dsh-peak-indicator'

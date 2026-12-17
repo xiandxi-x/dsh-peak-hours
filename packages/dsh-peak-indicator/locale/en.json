@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "title": "Peak Hours Indicator",
+    "description": "Shows whether DeepSeek is in peak or off-peak pricing below the conversation input; click to expand the countdown and the price table."
+  },
+  "loading": "Peak hours…",
+  "title": "DeepSeek pricing window",
+  "peak": "Peak",
+  "offPeak": "Off-peak",
+  "times": "{n}× pricing",
+  "halfPrice": "half price",
+  "endsIn": "ends in {count}",
+  "startsIn": "peak in {count}",
+  "endsInLabel": "Peak ends in",
+  "startsInLabel": "Peak starts in",
+  "endsAtLabel": "Ends at",
+  "startsAtLabel": "Starts at",
+  "rule": "Peak hours: Beijing time Monday–Friday 09:00–12:00 and 14:00–18:00 (01:00–04:00 and 06:00–10:00 UTC).",
+  "holidayNote": "Weekends and Chinese public holidays are off-peak all day. Holiday dates are checked against the 2025–2026 State Council calendar; a later year is priced as a regular weekday.",
+  "priceHead": "CNY / 1M tokens",
+  "unit": "hit / miss / output",
+  "rowPeak": "peak",
+  "rowOffPeak": "off-peak",
+  "columns": "order: cache hit · cache miss · output",
+  "error": "Peak hours unavailable: {message}",
+  "stale": "Last refresh failed: {message}. Showing the previous reading."
+}

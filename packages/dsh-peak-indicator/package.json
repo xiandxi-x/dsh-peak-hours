@@ -1,0 +1,44 @@
+{
+  "name": "dsh-peak-indicator",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "DeepSeek peak / off-peak pricing chip and click-to-open countdown popup for the DeepSeek Harness conversation status bar.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": "^0.3.0-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.src.js",
+    "build.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-locale"]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiandxi-x/dsh-peak-hours.git",
+    "directory": "packages/dsh-peak-indicator"
+  },
+  "homepage": "https://github.com/xiandxi-x/dsh-peak-hours#readme",
+  "bugs": {
+    "url": "https://github.com/xiandxi-x/dsh-peak-hours/issues"
+  }
+}

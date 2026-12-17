@@ -1,0 +1,7 @@
+# dsh-peak-host bundle patch: ONE Host-only row.
+# No `dsh.client` declaration and no `./client` export anywhere in this
+# package, so the client module table never scans it and nothing here can fail
+# the browser boot.
+- insert:
+    - id: peak-host
+      name: 'dsh-peak-host'

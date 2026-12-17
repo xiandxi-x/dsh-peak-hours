@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Peak Hours Service (Host only)",
+    "description": "Serves the DeepSeek peak / off-peak pricing window as JSON for other tools and plugins. This build has no UI: it adds no banner, chip, or page."
+  }
+}

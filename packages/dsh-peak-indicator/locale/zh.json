@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "title": "峰谷时段指示",
+    "description": "在对话输入框下方显示 DeepSeek 当前是高峰还是空闲计价时段，点击展开切换倒计时与价格表。"
+  },
+  "loading": "峰谷时段…",
+  "title": "DeepSeek 计价时段",
+  "peak": "高峰",
+  "offPeak": "谷时",
+  "times": "{n} 倍计价",
+  "halfPrice": "半价",
+  "endsIn": "{count} 后结束",
+  "startsIn": "{count} 后进入高峰",
+  "endsInLabel": "距高峰结束",
+  "startsInLabel": "距进入高峰",
+  "endsAtLabel": "结束时刻",
+  "startsAtLabel": "开始时刻",
+  "rule": "高峰时段：北京时间周一至周五 09:00–12:00、14:00–18:00（UTC 01:00–04:00、06:00–10:00）。",
+  "holidayNote": "周末与中国法定节假日全天按空闲计费；节假日按 2025–2026 年国务院公布日历核对，更晚年份按普通工作日处理。",
+  "priceHead": "人民币 / 百万 tokens",
+  "unit": "命中 / 未命中 / 输出",
+  "rowPeak": "高峰价",
+  "rowOffPeak": "空闲价",
+  "columns": "顺序：缓存命中 · 缓存未命中 · 输出",
+  "error": "无法获取峰谷时段：{message}",
+  "stale": "最近一次刷新失败：{message}，显示的是上一次结果。"
+}

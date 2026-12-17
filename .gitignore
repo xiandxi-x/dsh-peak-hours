@@ -1,0 +1,11 @@
+# Local tooling and editor settings
+node_modules/
+.pnpm-store/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+coverage/
+.env
+.env.*

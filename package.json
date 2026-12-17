@@ -1,0 +1,16 @@
+{
+  "name": "dsh-peak-hours",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Development repository for the DSH Peak Hours plugin pair: a host-only pricing clock and a click-to-open status-bar indicator.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "node packages/dsh-peak-indicator/build.mjs",
+    "test": "node --test --test-isolation=none",
+    "verify": "npm run build && npm test"
+  }
+}
